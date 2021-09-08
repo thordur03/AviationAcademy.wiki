@@ -49,6 +49,30 @@ Downwind (Meðvindursleggur/Undan Vindi)
 Base (ÞverLeggur)
 Final (Lokastefna)
 
+# Special VFR (SVFR)
+* Gives some IFR permission but is only used in rare conditions
+
+# Flight Information Service (FIS) 
+1. Basic Service.
+* Information useful for the safe and efficient conduct of flights.
+* Weather, conditions at aerodromes, general airspace activity information.
+2. Traffic Service.
+*Information about traffic to assist the pilot in avoiding other traffic (surveillance based).
+*Provides changes in heading and/or altitude. Pilot under VFR is responsible to remain in VMC at all times.
+3. Deconfliction Service. 
+* “Advanced” Traffic Service.
+* Pilot requesting this service is expected to be able to fly in IMC or be certain he will not end up in IMC.
+4. Procedural Service.
+* Non surveillance ATC providing instructions for minimum separation of aircrafts participating in this service.
+
+# Traffic Information
+Closing: The range between the two aircrafts is decreasing.   
+Converging: The aircrafts are on a converging course. There is a risk of collision.  
+Overtaking: One aircraft is travelling faster than the other in same or similar direction.  
+Crossing left: to right/right to left.  
+
+
+
 
 
 
