@@ -5,4 +5,4 @@
 
 ***
 
-## [Comunication](is.com)
+## [Comunication](com)
