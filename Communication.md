@@ -42,7 +42,12 @@ QNH: Pressure at MSL  = Altitude
 2. Flight information Service ( AFIS )
 3. Air-Ground Communication Service ( AGCS )
 
-
+# Traffic Pattern
+Upwind (Mótvindursleggur)
+Crosswind (Hliðarvindursleggur/ Krossvindur) 
+Downwind (Meðvindursleggur/Undan Vindi)
+Base (ÞverLeggur)
+Final (Lokastefna)
 
 
 
