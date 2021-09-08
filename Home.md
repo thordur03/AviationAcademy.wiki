@@ -1,8 +1,0 @@
-
-# Academy
-
-***
-
-***
-
-## [Comunication](com)
