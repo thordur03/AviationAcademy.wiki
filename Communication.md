@@ -4,9 +4,16 @@
 * Radio: 88 - 107.95
 * Navigation Systems: 108-117.975
 * Radio communications: 118.136.975  
+* 121.5 Emergency Frequency 
 * VFR frequency 25Khz interval 760 possibilities
-* 8.33 KHz interval is usedabove  FL195 2000 possibilities
+* 8.33 KHz interval is used above  FL195 2000 possibilities
+### VHF Range
+```
+Range(NM) = 1.25 (root(h1) + root(h2) )
 
+h1= Receiver altitude (feet).
+h2 = Transmitter elevation (feet).
+```
 # techniques
 * Listen for 5 seconds before you speak
 * mic 2cm from  mouth
