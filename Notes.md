@@ -1,2 +1,2 @@
 ## [Communication](Communication)
-## [Air Craft General Knowledge](AircraftGeneralKnowledge)
+## [Aircraft General Knowledge](AircraftGeneralKnowledge)
