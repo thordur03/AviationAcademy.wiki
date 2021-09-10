@@ -34,10 +34,29 @@ Tropopause is higher with hot climates and lowers with cold climates
   * for every 27 ft you loose 1 hPa at MSL
   * the higher you get the more difference there is between hPa lost
   * Vertical Isobar is lines across points with equal pressure
-
+## Barograph
+  * reads pressure
 # Density
 
-## 
+## Factors that affect density
+1. Tempature
+  * Heat makes air less dense
+2. Pressure
+  
+3. Altitude
+  * density drops with altitude
+4: Water vapor
+  * Density drops with more water vapor
+
+## Relative Density 
+* Current density/ISA density
+
+## Pressure Altitude 
+
+## Density Altiude
+DA=PA +/-(ISA)
+
+
 
 
 
