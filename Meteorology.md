@@ -1,4 +1,4 @@
-# Atmosphere
+# Atmosphere 
 
 ## Composition
   * Nitrogen(78%)
@@ -35,6 +35,9 @@ Tropopause is higher with hot climates and lowers with cold climates
   * the higher you get the more difference there is between hPa lost
   * Vertical Isobar is lines across points with equal pressure
 
+# Density
+
+## 
 
 
 
