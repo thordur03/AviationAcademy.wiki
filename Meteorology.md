@@ -24,5 +24,19 @@ Tropopause is higher with hot climates and lowers with cold climates
 
 # Pressure
 
+## Pascal
+  * 1 newton of pressure
+## Isobar 
+  * lines across pointswith equal pressure
+## PGF
+  * Pressure gradient force 
+## Vertical pressure variations 
+  * for every 27 ft you loose 1 hPa at MSL
+  * the higher you get the more difference there is between hPa lost
+  * Vertical Isobar is lines across points with equal pressure
+
+
+
+
  
 
