@@ -56,6 +56,51 @@ Tropopause is higher with hot climates and lowers with cold climates
 ## Density Altiude
 DA=PA +/-(ISA)
 
+# Tempiture
+
+## Earth heating
+* insolation: sun heats earth with short wave radiation
+* terrestrial radiation: earth heats up the atmosphere with long wave radiation
+* Co2 and water vapor hold the heat that comes from the long wave radiation the atmosphere
+* other ways to heat the atmosphere 
+  * Conduction: the lowest air in the atmosphere heats with conduction
+  * Convection (I): heat transfer that happens when air moves vertically
+  * Advection: heat transfer that happens when air moves horizontally 
+  * Latent heat
+
+* clouds hold the temperature very well and  makes it very stable
+* if there aren't any clouds the atmosphere can lose temperature very fast
+* Isothermal layer when heat is constant over a range of altitude
+
+# Pressure systems 
+* Symptoms
+  * High wind
+  * more clouds
+## low pressure system (cyclone)
+ 
+* winds in rotate anti clockwise around a low pressure system in the north hemisphere and opposite in the south
+* buys Ballots law says that if you sand with the wind to your back the low is to your left
+
+## high pressure system (anti cyclone)
+* Symptoms
+  * low winds
+  * few clouds
+  
+* subsidence
+
+## troughs 
+  * Extension of the low pressure. as active weather as in a depression
+## cols
+  * between 2 low pressure and 2 high pressure systems
+## Ridges
+
+# Altimitry
+* 1 hPa drops per every 27 ft 
+
+
+
+ 
+
 
 
 
