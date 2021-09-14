@@ -54,7 +54,7 @@ Tropopause is higher with hot climates and lowers with cold climates
 ## Pressure Altitude 
 
 ## Density Altiude
-DA=PA +/-(ISA)
+DA=PA +/-(ISA*118.1)
 
 # Tempiture
 
