@@ -114,7 +114,31 @@ DA=PA +/-(ISA*118.1)
 * conditional instability: if the air is saturated then its unstable and if its not saturated then its stable
 * if elr is the same as dalr the weather is stable
 
+# Turbulence
 
+* Low level turbulence is turbulence in the friction level
+  * Mechanical turbulence is made by for example houses, trees
+  * Thermal turbulence is made by heat rising from the ground
+* Turbulence around hills and mountains
+ * has to be above 15 knots and stable and wind has to increase with height
+ * makes a cap cloud on the mountain 
+ * creates rotor clouds and lenticularis clouds
+# Clouds
+ * Cloud base is used for Few and Sct
+ * Cloud Celling is used for BKN and Ovcst
+## types of clouds
+ * stratiform clouds (st): long and constant celling 
+ * cumuliform clouds (Cu): 
+ * Cirriform clouds  (Ci): very high up, thin and long
+## level of clouds
+ * low level clouds 0-6500 ft, ST SC CU CB
+ * medium level clouds (Alto) 6500-23000 ft, AS AC NS
+ * High level clouds (Cirro) 16500-45000 ft, CS CC CI
+ * Cumulonimbus can be at all levels
+# Rain
+ * Cu holds a lot of water 
+ * St holds very little water 
+ * coalescence theory says that water that hits each other and when it gets too heavy it falls as rain
 
 
  
