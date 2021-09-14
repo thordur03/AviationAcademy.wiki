@@ -66,7 +66,7 @@ DA=PA +/-(ISA*118.1)
   * Conduction: the lowest air in the atmosphere heats with conduction
   * Convection (I): heat transfer that happens when air moves vertically
   * Advection: heat transfer that happens when air moves horizontally 
-  * Latent heat
+  * Latent heat: heat absorbed and emitted when water changes form
 
 * clouds hold the temperature very well and  makes it very stable
 * if there aren't any clouds the atmosphere can lose temperature very fast
@@ -96,6 +96,24 @@ DA=PA +/-(ISA*118.1)
 
 # Altimitry
 * 1 hPa drops per every 27 ft 
+# humidity
+  * Evaporation: when water changes to gas
+  * saturation: the amount of water in the air, more saturation can be achieved by cooling or evaporation 
+  * condensation: happens when saturation is 100% and the air loses its water vapor and turns into clouds or dew
+  * Sublimation: if gas turns into ice without turning into water first, and the opposite
+# Adiabatics
+* Adiabatic process is the process where no energy is transferred into or out of the system
+* Adiabatic Cooling 
+* Adiabatic Warming
+* Adiabatic Lapse Rate
+* ELR: Environmental Lapse rate 2°C/1000f variable
+* DALR: Dry Adiabatic Lapse Rate 3°C/1000 ft
+* SALR: Saturated Adiabatic Lapse Rate 1.5°C/1000 ft
+* if elr is larger than dalr then conditions are unstable 
+* if elr is smaller then salr then conditions are stable 
+* conditional instability: if the air is saturated then its unstable and if its not saturated then its stable
+* if elr is the same as dalr the weather is stable
+
 
 
 
