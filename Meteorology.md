@@ -174,6 +174,18 @@ DA=PA +/-(ISA*118.1)
 ## friction layer 
   * into the friction layer: back and decrease 
   * out of the friction layer: veer and increase
+## Diurnal variation
+  * during day wind veers and increases 
+  * and during night it backs and decreases 
+## sea breezes
+ * land heats up and air around it rises and sucks in air from the sea because the sea is colder
+## Land breases
+
+## Anabatic wind
+  * Wind streams up the valley as it heats up during the day
+## Katabatic Winds 
+  * Wind streams into the valley as it cools during the night
+
 
 
 
