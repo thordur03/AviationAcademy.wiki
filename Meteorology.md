@@ -186,8 +186,39 @@ DA=PA +/-(ISA*118.1)
 ## Katabatic Winds 
   * Wind streams into the valley as it cools during the night
 
+# Visibility
+  * 2 main obstructions are water and solid particles
+  * Preticcipation can hinder visability
+## Fog
+  * visibility is less than 1000m and RH is 100%
+  * Radiation Fog 
+    * fog that is right on the surface and happens when the surface cools quickly during night 
+  * Advection Fog
+    * needs a lot of wind and moisture
+  * Hill Fog/Orographic fog
+    * happens when air moves over a mountain and cools down
+  * Artic smoke/steam fog
+    * when cold air goes over a hot surface
+  
+## Mist
+ * visibility is between than 1000m and  5000m and RH is 95% or more
+## Haze 
+ * visibility is less than 5000m due to solid particles
+
+# Icing
+ * Happens when super cooled water hits the wing 
+ * clouds with a lot of water has more icing (CB Cu, Layered Clouds, Nimbostratus)
+## Types of ice
+* Rime Ice
+  * Happens from small droplets
+* Clear Ice 
+  * Happens from large water droplets 
+* Mixed ice 
+ * is a mixture of rime and clear ice
+* Freezing Rain
+ * happens when super cooled water falls on the wing
+* Hoar Ice
+ * Happens when water vapor hits a freezing wing 
 
 
-
- 
 
