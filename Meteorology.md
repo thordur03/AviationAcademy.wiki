@@ -140,8 +140,23 @@ DA=PA +/-(ISA*118.1)
  * St holds very little water 
  * coalescence theory says that water that hits each other and when it gets too heavy it falls as rain
 
+# Thunderstorms
 
- 
+* the magic number 3
+  * Things needed for thunderstorm
+    * unstable atmosphere
+    * Moisture
+    * Trigger action: Can be the sun, can be the wind coming on a mountain, something that pushes the air up
+* Types of thunderstorms
+  * Air mass thunderstorms
+  * Frontal thunderstorms
+  * squall thunderstorms
+* Stages of thuderstorm
+  * Initial stage (20 mins) lots of up draught and only upstreaming.
+  * Mature stage (20 mins) starts when rain starts and creates a down draught but the up draught is still happening.
+  * dissipating stage (2hr) up draught stops and the clouds dies out after about 2 hours  
+* Turbulence up to 20nm from the  
+* Gust front is where the down stream ends
 
 
 
