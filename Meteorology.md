@@ -158,7 +158,22 @@ DA=PA +/-(ISA*118.1)
 * Turbulence up to 20nm from the  
 * Gust front is where the down stream ends
 
+# Low Level Winds
+* 1kt = 0,5 m/s
+* 1nm = 1,852 km
+* veering: wind direction moves clockwise 
+* backing: wind direction moves anti clockwise 
 
+## Pressure gradient force 
+  * from high pressure to low pressure
+  * increases with closer isobars
+## Coriolis force 
+  * is the earth moving beneath the wind
+  * apparent force that makes things move anti clockwise in the north hemisphere and clock wise in the south.
+* Geostrophic wind: is when the PGF and Coriolis force are equal
+## friction layer 
+  * into the friction layer: back and decrease 
+  * out of the friction layer: veer and increase
 
 
 
