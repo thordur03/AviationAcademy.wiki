@@ -219,6 +219,16 @@ DA=PA +/-(ISA*118.1)
  * happens when super cooled water falls on the wing
 * Hoar Ice
  * Happens when water vapor hits a freezing wing 
+# Metar
+  * Current weather
+#TAF
+
+  * Not in TAF
+   * QNH
+   * Temp and dew point
+   * recent weather
+# WAFS SIGWX
+* World Area Forecast System Significant Weather
 
 
 
