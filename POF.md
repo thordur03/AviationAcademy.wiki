@@ -164,3 +164,12 @@ r = v2/(g*tan(bank))
 * Roll causes yaw and yaw causes roll
 * High diractional and low lateral stability : Spiral divergence
 * High lateral stability and low directional stability: dutch roll(Larger aircraft)
+
+## Mass Balance 
+* Best to have the CG closer to the hinge
+# Aerodynamic balance
+* to help the pilot move the control surfaces
+* Horn balance: Aerodynymic force is put in front of the CG to help push the control surface 
+* Ballance tabs move in opasite direction to assist the pilot in moving the controls
+* anti balance tab to make it harder to move the control surface to increase feel
+* fixed trim tab: adjustable by mechanics 
