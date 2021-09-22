@@ -127,3 +127,31 @@ r = v2/(g*tan(bank))
 * you can get a higher of AoA with slots and therefore get more lift
 * with flaps you get extra lift 
 
+# Stability
+* Positive static stability
+* Neutral static stability
+* Negative static stability
+
+* Positive Dynamic stability
+* Neutral Dynamic stability
+* Dynamic Instability 
+
+* Controllability: how well the pilot can control the aircraft 
+* Maneuverability: how well the aircraft can maneuver 
+
+## Lateral axis (pitch): Longitudinal stability
+
+* Longitudinal Dihedral angle
+ * diffrences in angle between the wing and tailplane
+ * the angle of the horizontal stabilizer is lower than the wings and increases positive stability 
+* if cg goes aft the stability and controllability will decrease 
+* if cg is forward the stability will be very stable  leading to very low maneuverability 
+
+## Longitudinal axis (roll): Lateral Stability
+ * wing dihedral
+  * the angle of the wing to the body on the lateral axis 
+  * wing dihedral helps the aircraft right itself from sideslip 
+ * sweepback
+* Normal axis (yaw)
+  * Directional stability
+
