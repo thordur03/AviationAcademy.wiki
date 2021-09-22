@@ -23,3 +23,107 @@ Drag = Cd*1/2p*V2
 * Fine pitch prop
 *  Course Pitch prop
 * Variable Pitch prop
+
+# Left tendency of aircraft
+## Causes
+* Slipstream
+* Torque Effect
+* Gyroscopic effect
+* P-Factor
+# Power curve
+* backside of the power curve
+* Thrust available on a fixed pitch decreases with speed
+
+* Vx: best climb angle
+* Vy: best climb speed
+* Vmin: Lowest speed 
+* VMax: Max speed possible in level flight 
+* Vend: Endurance
+* VRange: Max range speed
+
+# Power Curve 
+
+# Climb
+* Zooming climb: Build up speed then pull the yoke to climb 
+* Steady climb: select a pitch and add power and keep a steady vertical speed
+* Bad for climb
+  * Power Reduction
+  * Weight of aircraft increased 
+  * OAT Increases
+  * Pressure decreases
+  * to low or high speeds
+* the Lower the density the worse the climb
+* absolute celling is where the aircraft cant climb any more due to density
+* working celling
+* Headwind 
+  * Ground speed decreases and decreases the distance
+* Tailwind 
+  * Ground speed increases and Increasing the distance
+* flaps help the plane become airborne sooner but decreases the climb speed
+
+# Turns
+* Ailerons turn the aircraft and then lift is both pulling up and to the side
+* Centripetal force contributes to pull the aircraft towards the center of the turn
+* Lift is always Larger than the weight in a turn
+* Ratio there is called G force 
+* need to increase power to hold the same speed
+* if power is maintained speed is decreases and induced drag increases 
+* Factors in the turning radius
+ * Speed
+  * if you go faster the turn radius increases 
+* High speed larger radius
+* Low speed smaller radius
+* High bank angle small radius
+* Low bank angle large radius
+
+r = v2/(g*tan(bank)) 
+# Adverse Yaw
+* more drag on the outside of the wing because it turns faster and there is parasite drag 
+* if the you turn right the nose wants to go left; 
+  * you can work against adverse yaw with
+    * Differential ailerons turns the wing more that's lower 
+    * Frise ailerons creates more drag on the wing that's lower
+    * Both
+# unbalanced turn
+  * Unbalanced when longitudinal axis 
+# slipping turn 
+ * the outer wing goes faster in the turn
+  * and the nose turns out of the turn
+   * so you can put more  right rudder to balance it
+
+# Skidding turn 
+ * the nose turns into the center of the turn and you use left rudder to compensate 
+
+* standard rate turn 3° per second or 360° in two mins
+
+* Flaps are used to generate more lift
+* Flaps change the form of the wings
+* Always increase camber
+
+# advantages to flaps use
+* Lower stall speed
+* steeper approach
+
+* shorter take off and landing
+* possibilites for more weight in some situations
+
+# disadvantages of flaps
+* more drag at take off
+* Lower climb rate
+* lower L/D ratio
+* stalling angle is lower
+
+# influence of flaps on center of pressure
+* center of pressure moves back
+* CG does not change
+# influence of flaps on cl
+* if flap setting increases but same altitude => push controls forward 
+* lower AoA but same lift with flaps
+# Lift/Drag
+
+# Leading edge high lift devices, Slats and slots
+* leading edge flaps only on large airlines (slats)
+* Slots lets air come from under the wing
+* you can get a higher of AoA with slots and therefore get more lift
+* with flaps you get extra lift 
+
