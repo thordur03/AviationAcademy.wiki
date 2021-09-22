@@ -153,7 +153,14 @@ r = v2/(g*tan(bank))
   * wing dihedral helps the aircraft right itself from sideslip and helps increase stability
   * anheadral helps decreases stability so it wont be to stable from the pendula effect
  * sweepback
+  * sweepback icreases lateral stability and stops side slip because the wing that is out of the turn has more airflow and dragw that pulls the aircraft out of the slip
  * Pendula effect usually on high wing aircraft, cg is lower than the wing therefore the weight works like a pendula and makes the aircraft roll back 
-* Normal axis (yaw)
-  * Directional stability
-
+## Normal axis (yaw): Directional stability
+ * if an aircraft turns into the wind during gust its directionally stable 
+ * small Fin with a large arm is as large fin with a small arm
+ * Keel effect: amount of keel area behind the CG: if the keel effect is small a larger the fin is needed
+   * Dorsal and ventral fins help increase the keel effect
+ * sweepback makes the aircraft go into the wind because there is more air going on the wing that's in the wind
+* Roll causes yaw and yaw causes roll
+* High diractional and low lateral stability : Spiral divergence
+* High lateral stability and low directional stability: dutch roll(Larger aircraft)
