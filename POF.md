@@ -150,8 +150,10 @@ r = v2/(g*tan(bank))
 ## Longitudinal axis (roll): Lateral Stability
  * wing dihedral
   * the angle of the wing to the body on the lateral axis 
-  * wing dihedral helps the aircraft right itself from sideslip 
+  * wing dihedral helps the aircraft right itself from sideslip and helps increase stability
+  * anheadral helps decreases stability so it wont be to stable from the pendula effect
  * sweepback
+ * Pendula effect usually on high wing aircraft, cg is lower than the wing therefore the weight works like a pendula and makes the aircraft roll back 
 * Normal axis (yaw)
   * Directional stability
 
