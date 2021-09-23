@@ -20,9 +20,10 @@ Drag = Cd*1/2p*V2
 * But the governor keeps the rpm the same on a variable pitch prop
 * a variable pitch prop can rotate up to 90°
 ## types of prop
-* Fine pitch prop
-*  Course Pitch prop
-* Variable Pitch prop
+* Fine pitch prop: Good for slow flight
+* Course Pitch prop: good for cruise flight
+* Variable Pitch prop: good for all flight 
+
 
 # Left tendency of aircraft
 ## Causes
@@ -166,10 +167,19 @@ r = v2/(g*tan(bank))
 * High lateral stability and low directional stability: dutch roll(Larger aircraft)
 
 ## Mass Balance 
+* Weight is force down to gravity from a ojbect
+* Mass is how many atoms a object holds
+
 * Best to have the CG closer to the hinge
 # Aerodynamic balance
 * to help the pilot move the control surfaces
-* Horn balance: Aerodynymic force is put in front of the CG to help push the control surface 
-* Ballance tabs move in opasite direction to assist the pilot in moving the controls
+* Horn balance: Aerodynamic force is put in front of the CG to help push the control surface 
+* Balance tabs move in oposite direction to assist the pilot in moving the controls
 * anti balance tab to make it harder to move the control surface to increase feel
 * fixed trim tab: adjustable by mechanics 
+
+# pitching moment
+ * Nose Down pitch the CP is aft of CG
+ * Nose Down pitch the CP is forward of CG
+# Stall, Spin Load Factor Speeds
+
