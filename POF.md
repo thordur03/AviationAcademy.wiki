@@ -182,4 +182,39 @@ r = v2/(g*tan(bank))
  * Nose Down pitch the CP is aft of CG
  * Nose Down pitch the CP is forward of CG
 # Stall, Spin Load Factor Speeds
+# initial stall
+ * when angle is too low
+# secondary stall
+* when load factor is too much after bad stall recovery 
 
+# Stall speeds
+
+* Vso: When aircraft in landing configuration e. flaps down and gear down 
+ * stuff out
+* Vs1 when aircraft is in clean config  flaps and gear up
+ * stuff in
+s1gnew = s1gold*root(weightnew/weightold)
+root(1/cos(bank))*oldstallspeed
+
+# Spin
+* when one wing stalls more than the other  and starts to yaw, pitch and roll uncontrollably in circles 
+
+# speeds
+## IAS(Indicated airspeed): shown airspeed
+* Direct coloration Dynamic pressure 
+* IAS does not change with altitude 
+## TAS(True airspeed): right airspeed 
+* TAS increases about 2% every 1000 feet
+## GS(Groundspeed): Right airspeed
+* Ground Speed is TAS +/-  wind
+
+# Load Factor
+* Positive load factor: when your pushed into your seats
+* Negative Load factor: when your pushed into your seatbelt
+regular: plus 2,5-3,8 minus -1,52
+Limited aerobatic: plus 4,4 minus -1,76
+Aerobatic: plus 6 minus 3
+
+# Stall in a turn
+* stall always increases in a turn because of the increased load factor
+root(1/cos(bank angle deg))*straight flight stall speed = new stall speed
