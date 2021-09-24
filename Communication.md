@@ -1,6 +1,6 @@
 # VHF
 * VHF: 30 -300 Mhz
-* Wavelength: 10-2 m
+* Wavelength: 2-10 m
 * Radio: 88 - 107.95
 * Navigation Systems: 108-117.975
 * Radio communications: 118.136.975  
