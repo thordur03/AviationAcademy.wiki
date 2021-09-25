@@ -31,3 +31,10 @@
 
 # AGK
 * Documents on board
+
+# kíkja sérstaklega á 
+* Dnsity og water vapor
+* alla v hraðana
+* load factor
+* axis stability
+* spins og cg
