@@ -64,8 +64,9 @@ DA=PA +/-(ISA*118.1)
 * Co2 and water vapor hold the heat that comes from the long wave radiation the atmosphere
 * other ways to heat the atmosphere 
   * Conduction: the lowest air in the atmosphere heats with conduction
-  * Convection (I): heat transfer that happens when air moves vertically
+  * Convection (I): heat transfer that happens when air moves vertically this is what creates cumulus clouds
   * Advection: heat transfer that happens when air moves horizontally 
+    * cold advection: when cold air replaces hot rising air 
   * Latent heat: heat absorbed and emitted when water changes form
 
 * clouds hold the temperature very well and  makes it very stable
@@ -82,18 +83,26 @@ DA=PA +/-(ISA*118.1)
 * buys Ballots law says that if you sand with the wind to your back the low is to your left
 
 ## high pressure system (anti cyclone)
+* when air converges(comes together) and increases pressure at the surface and so surfaice air flows away but is slower due to friction and so the pressure increases
 * Symptoms
   * low winds
-  * few clouds
-  
-* subsidence
+  * few clouds due to adiabatic warming as air descends 
+  * haze during the summer cause it cant escape into the atmoisphere
+  * in winter there is more fog with as the earth cools and surface tempiture inversions 
+* as air moves into higher pressure it compresses and warms adiabatically
+* subsidence: when air descends into a high pressure area 
 
 ## troughs 
-  * Extension of the low pressure. as active weather as in a depression
+  * Extension of the low pressure. as active weather as in a depression or even worse
 ## cols
   * between 2 low pressure and 2 high pressure systems
+  * wide spaced isobars 
+' low winds
+  * in summer it is usually thundery 
+  * in winter it is usually foggy
 ## Ridges
-
+  * a finger like protuition
+  * less subsidence and so convection can happen in summer which makes CU clouds
 # Altimitry
 * 1 hPa drops per every 27 ft 
 # humidity
