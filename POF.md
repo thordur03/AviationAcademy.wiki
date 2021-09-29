@@ -55,7 +55,7 @@ Drag = Cd*1/2p*V2
   * to low or high speeds
 * the Lower the density the worse the climb
 * absolute celling is where the aircraft cant climb any more due to density
-* working celling
+* service celling when an aircraft 
 * Headwind 
   * Ground speed decreases and decreases the distance
 * Tailwind 
