@@ -23,3 +23,19 @@
 1. 43.23 SM
 2. 149.4 KM
 3. 2244624 M
+
+* Great Circle
+* Great Circle Track
+* Small Circle
+* Rhumb Line
+
+*  Departure(NM) = change in long(min)*cos(lat)
+1. 150
+2. 38°41
+3. 636 NM 
+4. 60N 170W 
+5. 258.9 NM
+6. 83° 36´
+7. 36.46
+8. 30° breyting 
+9. 173°48 W
