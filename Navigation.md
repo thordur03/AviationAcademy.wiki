@@ -39,3 +39,13 @@
 7. 36.46
 8. 30° breyting 
 9. 173°48 W
+
+--
+1. 12.5 KM
+2. 108 NM
+3. 1: 200 000
+4. 1:250 0000
+
+Distance = speed+time
+TT+-VAR=MT +- WCA = MH +- DEV = CH
+TT+-WCA=TH+-VAR=MH+-DEV=CH
