@@ -49,3 +49,10 @@
 Distance = speed+time
 TT+-VAR=MT +- WCA = MH +- DEV = CH
 TT+-WCA=TH+-VAR=MH+-DEV=CH
+
+TT:119 Dist:27
+TT:22  Dist: 33
+TT:282 Dist: 97
+TT:31  Dist: 51
+TT:164 Dist 128
+TT:344 Dist: 45
