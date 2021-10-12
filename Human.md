@@ -27,5 +27,19 @@ Mesusred in mm/hg
 * High pressure 140/90 
 * Red blood cells: has Haemaoglobin that takes oxygen
 * White Blood Cell
-* 
-* 
+
+# Reflexes
+* conditional
+* unconditional
+
+* Sensory memories (2-8)
+* Iconic memories()
+
+## Memories 
+ * Sort term
+  * Chunking
+  * Association
+ * Long term
+  * semantic memory
+  * Episodic memory
+  * (Procedural Memories)
