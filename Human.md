@@ -43,3 +43,7 @@ Mesusred in mm/hg
   * semantic memory
   * Episodic memory
   * (Procedural Memories)
+## Decompression sickness
+* bents: Joints
+* creeps: Skin
+* Chokes: Raspatory system
