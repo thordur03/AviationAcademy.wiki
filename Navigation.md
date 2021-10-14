@@ -61,3 +61,11 @@ Local Mean Time: the time accounting for where the sun is over you
 Zone Time: Divided into 24 time zones, each zone is 15° 
 Local Time: the time in country which the government choses 
 Civil Twilight: 6° under the horizon
+
+Pilotage: using visual references and maps to navigate
+Dead Reckoning: when visual references are not available and using compass to navigate on a heading pre calculated during fight planning 
+NDB: Non Directional Beacon: 300 - 450 Khz
+ADF: Automatic Direction Finder190 - 1750 Khz
+
+
+ 
