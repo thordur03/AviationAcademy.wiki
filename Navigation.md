@@ -56,3 +56,8 @@ TT:282 Dist: 97
 TT:31  Dist: 51
 TT:164 Dist 128
 TT:344 Dist: 45
+
+Local Mean Time: the time accounting for where the sun is over you
+Zone Time: Divided into 24 time zones, each zone is 15° 
+Local Time: the time in country which the government choses 
+Civil Twilight: 6° under the horizon
