@@ -47,3 +47,14 @@ Mesusred in mm/hg
 * bents: Joints
 * creeps: Skin
 * Chokes: Raspatory system
+## Inner Ear
+The vestibular system is located in the inner ear. It gives us our sense of balance.   
+It consists of a bunch of very small organs, each capable of giving us a better sense of balance.   
+The three semi-circular channels are filled with liquid.  
+
+## Eyes
+* cones: direct vision
+* Rods:  preliberal vision  
+* Night adaptation: 7 minutes for the cones, 30 minutes for the rods
+* Hyperopia: Long-sightedness ---> Corrected with convex lenses
+* Myopia Short-sightedness ---> Corrected with concave lenses 
