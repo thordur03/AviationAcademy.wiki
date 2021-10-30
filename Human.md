@@ -51,10 +51,20 @@ Mesusred in mm/hg
 The vestibular system is located in the inner ear. It gives us our sense of balance.   
 It consists of a bunch of very small organs, each capable of giving us a better sense of balance.   
 The three semi-circular channels are filled with liquid.  
-
+* otoliths: ??
+## Middle and outer ear 
+* Eustachian tube: equalizes pressure in the middle ear 
+* The middle ear starts with the ear drum (which seperates the outer and middle ear). Inside the middle ear is the ossicles
 ## Eyes
-* cones: direct vision
-* Rods:  preliberal vision  
+* cones: direct vision 
+* Rods:  preliberal vision, More sensitive to light
 * Night adaptation: 7 minutes for the cones, 30 minutes for the rods
-* Hyperopia: Long-sightedness ---> Corrected with convex lenses
-* Myopia Short-sightedness ---> Corrected with concave lenses 
+* Affect Night vision: Age, alcohol intake, smoking and altitude
+* Hyperopia: Long-sightedness ---> Corrected with convex lenses, Eyball is too short
+* Myopia Short-sightedness ---> Corrected with concave lenses, Eyeball is too long  
+* Astigmatism: misshaped cornea, resulting in an uneven visual field.
+* ciliary muscles: alter the lens shape to allow the eyes to focus on objects both close and far away
+* the outer chamber contains the lens
+
+## Illusions 
+* A coordinated and prolonged turn will cause the hairs in the vestibular system to align and perceive that one is flying straight and level (the centripetal force of the turn will force the body into the seat, just like gravity, thus giving the perception of straight and level flight). When the roll is reserved, a magnified and incorrect sensation of opposite bank angle will result, even though the airplane might not be banking in that direction.
