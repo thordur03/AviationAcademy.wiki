@@ -71,3 +71,6 @@ The three semi-circular channels are filled with liquid.
 
 ## Illusions 
 * A coordinated and prolonged turn will cause the hairs in the vestibular system to align and perceive that one is flying straight and level (the centripetal force of the turn will force the body into the seat, just like gravity, thus giving the perception of straight and level flight). When the roll is reserved, a magnified and incorrect sensation of opposite bank angle will result, even though the airplane might not be banking in that direction.
+
+## stress
+* Physiological symptoms of short term stres: Cortisol discharge in the blood, increased blood pressure and increased attention for a short time
