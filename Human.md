@@ -9,9 +9,12 @@ Autonomic System
   * Lífsnauðsinleg efni
   * Súrefni
 # Respiratory System
+ * ¾ at 8.000 feet
+ * ½ at 18.000 feet
+ * ¼ at 36.000 feet
  * oxygen intake
  * release of Co2
- * NItrogen Intake
+ * Nitrogen Intake
 * alveoli: take Co2 out of the blood and Oxygen and nitrogen into the blood
 * automatic process(ANS)
   * rate and depth can be controlled
